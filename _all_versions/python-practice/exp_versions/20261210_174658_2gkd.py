@@ -1,3 +1,0 @@
-result = []
-
-for i in 
