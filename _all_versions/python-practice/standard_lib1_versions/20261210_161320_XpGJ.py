@@ -1,0 +1,8 @@
+import platform
+from datetime import datetime
+from collections import Counter
+
+operating_system = platform.system()
+python_version = platform.python_version()
+
+current_time = datetime.

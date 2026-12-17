@@ -1,0 +1,5 @@
+first_name = 'sai'
+country = 'india'
+city = 'visakhapatnam'
+age = 18
+is_married = False

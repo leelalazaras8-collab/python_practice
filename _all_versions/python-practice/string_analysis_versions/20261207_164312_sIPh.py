@@ -1,0 +1,1 @@
+og_string = "UNAUTHORIZED   ACCESS   DETECTED"

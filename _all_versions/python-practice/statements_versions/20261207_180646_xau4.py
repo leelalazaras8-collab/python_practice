@@ -1,0 +1,7 @@
+user_role = "analyst"
+is_authorized = True
+
+if is_authorized:
+    if user_role == "admin":
+        print("admin access")
+    elif     
